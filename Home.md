@@ -108,9 +108,9 @@ production:
 
 We finally reached the important part! What items do you want to generate? The rules I said before about `@` refering to slimefun items is still here, this list defines each production entry a machine can have, this is what each parameter means:
 
-First parameter: Item type / Slimefun item to generate
-Second parameter: Time in seconds
-Third parameter: Energy consumed every 0.5s (Internally slimefun checkes machines every 0.5s)
+- First parameter: Item type / Slimefun item to generate
+- Second parameter: Time in seconds
+- Third parameter: Energy consumed every 0.5s (Internally slimefun checkes machines every 0.5s)
 
 So for instance the first entry (`["COPPER_INGOT", 10, 5]`) means:
 Generate COPPER_INGOT (minecraft's one, not slimefun's as there is no `@`), every 10 seconds, consuming 10 energy per second or (5 every 0.5s), if you need to calculate how much energy in total this will require then you will need to do `(10 * 5 * 2) = 100 J`.
