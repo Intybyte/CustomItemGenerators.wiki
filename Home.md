@@ -60,7 +60,7 @@ After `_` there must be the id of the head from `http://textures.minecraft.net/t
 
 `energy-capacity: 1024`
 
-This is how much energy can the machine itself store, it is like the machine has its own internal battery, the capacity must be greater than the energy consumption of all recipes, otherwise it will never have enough power to craft the item, in case you forget about it, there is a console error/warning that will notify you, this is true for other necessary config entries too.
+This is how much energy can the machine itself store, it is like the machine has its own internal battery, the capacity must be greater than the energy consumption of all recipes, otherwise it will never have enough power to craft the item, in case you forget about it, there is a console error/warning that will notify you, in case you misconfigurate something there will always be a warning/error on the console.
 
 <hr/>
 
@@ -82,7 +82,7 @@ recipe:
       - ['B', "@MAGNET"]
       - ['C', "@LEAD_INGOT"]
 ```
-This is how you want the recipe to be crafted, the `type:` must always be a slimefun machine, so putting something like `CRAFTING_TABLE` won't work, you can add addons slimefun machines too, like `KITCHEN` added by exotic garden, however this won't work if there are no existing recipes added by said addon, as what the plugin internally do is:
+This is how you want the recipe to be crafted, the `type:` must always be a slimefun machine, so putting something like `CRAFTING_TABLE` won't work, you can add addons slimefun machines too, like `KITCHEN` added by exotic garden, however this won't work if there are no existing items that use said recipe, as what the plugin internally do is:
 
 - Get all slimefun items
 - Get put each recipe type in a set
