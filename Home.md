@@ -106,7 +106,9 @@ production:
     - ["@CARBONADO", 3, 100]
 ```
 
-We finally reached the important part! What items do you want to generate? The rules I said before about `@` refering to slimefun items is still here, this list defines each production entry a machine can have, this is what each parameter means:
+We finally reached the important part! What items do you want to generate? The rules I said before about `@` refering to slimefun items is still here, and there is one more feature, if you write "COPPER_INGOT 5" then you can specify the produced amount, if there is no space and number 1 will be assumend.
+
+This list defines each production entry a machine can have, this is what each parameter means:
 
 - First parameter: Item type / Slimefun item to generate
 - Second parameter: Time in seconds
@@ -114,5 +116,13 @@ We finally reached the important part! What items do you want to generate? The r
 
 So for instance the first entry (`["COPPER_INGOT", 10, 5]`) means:
 Generate COPPER_INGOT (minecraft's one, not slimefun's as there is no `@`), every 10 seconds, consuming 10 energy per second or (5 every 0.5s), if you need to calculate how much energy in total this will require then you will need to do `(10 * 5 * 2) = 100 J`.
+
+<hr/>
+
+These are some optional entries you might be interested with:
+
+`entry-randomizer: true`: normally disabled, this stops you from cycling through the entries and the generated item will be choosen randomly between each production entry.
+
+<hr/>
 
 If you finished reading the guide thank you, and now you are READY to create your own machines o7.
