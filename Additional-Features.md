@@ -1,0 +1,1 @@
+`entry-randomizer: true`: normally disabled, this stops you from cycling through the entries and the generated item will be choosen randomly between each production entry.
