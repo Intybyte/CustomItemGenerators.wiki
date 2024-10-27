@@ -119,10 +119,4 @@ Generate COPPER_INGOT (minecraft's one, not slimefun's as there is no `@`), ever
 
 <hr/>
 
-These are some optional entries you might be interested with:
-
-`entry-randomizer: true`: normally disabled, this stops you from cycling through the entries and the generated item will be choosen randomly between each production entry.
-
-<hr/>
-
-If you finished reading the guide thank you, and now you are READY to create your own machines o7.
+If you finished reading the guide thank you, and now you are READY to create your own machines o7. You might be interested in reading the additional features.
