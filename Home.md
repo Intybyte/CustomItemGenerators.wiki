@@ -119,4 +119,4 @@ Generate COPPER_INGOT (minecraft's one, not slimefun's as there is no `@`), ever
 
 <hr/>
 
-If you finished reading the guide thank you, and now you are READY to create your own machines o7. You might be interested in reading the additional features.
+If you finished reading the guide thank you, and now you are READY to create your own machines o7. You might be interested in reading the [additional features](https://github.com/Intybyte/CustomItemGenerators/wiki/Additional-Features).
